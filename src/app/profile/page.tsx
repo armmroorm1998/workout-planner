@@ -47,7 +47,7 @@ function ProfileEditor() {
     try {
       await saveProfile(user.uid, formToProfile(form));
       await refreshProfile();
-      if (setup) router.replace("/programs/new?template=sample");
+      if (setup) router.replace("/explore");
       else setMsg("บันทึกแล้ว ✓");
     } catch (err) {
       setMsg(errorMessage(err));
